@@ -37,7 +37,7 @@ pipeline{
         stage('Run the Application'){
             steps{
 
-                sh 'java -cp demomvnappv2-1.0-SNAPSHOT.jar com.demo_mvn_app_v2.io.App'
+                sh 'java -cp target/demomvnappv2-1.0-SNAPSHOT.jar com.demo_mvn_app_v2.io.App'
             }
         }
 
