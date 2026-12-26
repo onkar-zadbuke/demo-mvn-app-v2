@@ -10,12 +10,11 @@ pipeline{
     stages{
         stage('Initialize the App'){
             steps{
-
+                
                 sh '''
                 echo "PATH = $PATH"
                 echo "M2_HOME" = "$M2_HOME"
                 mvn --version
-
                 '''
             }
         }
@@ -30,7 +29,11 @@ pipeline{
             }
 
         }
-
+        stage('Build and Package'){
+            steps{
+                sh 'mvn clean package'
+            }
+        }
 
     }
 
